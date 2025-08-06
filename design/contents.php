@@ -138,7 +138,7 @@
     </header>
 
     <nav>
-        <!-- Modified the login button to trigger a modal -->
+    
         <button type="button" class="btn btn-warning" data-toggle="modal" data-target="#loginModal">LOGIN</button>
     </nav>
 

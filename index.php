@@ -7,7 +7,9 @@ include 'plugin.php';
 <?php
     include 'design/navbar.php';
     include 'design/contents.php';
+    
     include 'design/modal.php';
+    
 ?>
 
 
